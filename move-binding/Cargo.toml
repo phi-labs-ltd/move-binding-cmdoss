@@ -15,7 +15,7 @@ indexmap = "2.0"
 reqwest = { version = "^0.12", features = ["blocking", "json"] }
 serde_json = "^1.0.138"
 anyhow = "1.0.98"
-sui-sdk-types.workspace = true
+sui-sdk-types = { workspace = true, features = ["serde"] }
 fastcrypto = "0.1.9"
 bcs = "0.1.6"
 move-core-types.workspace = true
