@@ -1,6 +1,6 @@
 [package]
 name = "move-binding-derive"
-version = "0.1.1"
+version = "0.1.2"
 authors = ["Mysten Labs <build@mystenlabs.com>"]
 license = "Apache-2.0"
 publish = ["kellnr"]
@@ -17,8 +17,8 @@ proc-macro2 = "^1.0.74"
 serde = { workspace = true, features = ["derive"] }
 sui-sdk-types.workspace = true
 sui-transaction-builder.workspace = true
-move-binding = { path = "../move-binding", version = "0.1.0", registry = "kellnr" }
-move-types = { path = "../move-types", version = "0.1.0", registry = "kellnr" }
+move-binding = { path = "../move-binding", version = "0.1.2", registry = "kellnr" }
+move-types = { path = "../move-types", version = "0.1.2", registry = "kellnr" }
 bcs = "0.1.6"
 thiserror.workspace = true
 
